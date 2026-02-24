@@ -1,0 +1,110 @@
+[
+  {
+    "url": "https://www.google.com/",
+    "time": "2025-12-11T19:18:40.433633Z",
+    "label": "bad",
+    "confidence": 1.0
+  },
+  {
+    "url": "https://www.google.com/",
+    "time": "2025-12-11T19:14:47.452038Z",
+    "label": "bad",
+    "confidence": 1.0
+  },
+  {
+    "url": "https://sisimtel.com.mx/ecommerce/images/.../freebank/myposte/index.html?MfcISAPICommand=SignInFPP&UsingSSL=1&email=&userid=",
+    "time": "2025-12-11T19:14:35.247723Z",
+    "label": "bad",
+    "confidence": 1.0
+  },
+  {
+    "url": "https://sisimtel.com.mx/ecommerce/images/.../freebank/myposte/index.html?MfcISAPICommand=SignInFPP&UsingSSL=1&email=&userid=",
+    "time": "2025-12-11T19:14:33.352092Z",
+    "label": "bad",
+    "confidence": 1.0
+  },
+  {
+    "url": "https://sisimtel.com.mx/ecommerce/images/.../freebank/myposte/index.html?MfcISAPICommand=SignInFPP&UsingSSL=1&email=&userid=",
+    "time": "2025-12-11T19:14:29.170082Z",
+    "label": "bad",
+    "confidence": 1.0
+  },
+  {
+    "url": "www.sisimtel.com.mx/ecommerce/images/.../freebank/myposte/index.html?MfcISAPICommand=SignInFPP&UsingSSL=1&email=&userid=",
+    "time": "2025-12-11T19:14:17.831927Z",
+    "label": "bad",
+    "confidence": 1.0
+  },
+  {
+    "url": "http://paypal.com.cgi.bin.webscr.cmd.login.submit.dispatch.5885d80a13c03faee8dcbcd55a50598f04d34b4bf5tt1.mediareso.com/secure-code90/security/",
+    "time": "2025-12-11T19:13:44.938913Z",
+    "label": "bad",
+    "confidence": 1.0
+  },
+  {
+    "url": "https://www.google.com/",
+    "time": "2025-12-11T19:13:32.494052Z",
+    "label": "bad",
+    "confidence": 1.0
+  },
+  {
+    "url": "https://www.google.com/",
+    "time": "2025-12-11T19:13:18.658757Z",
+    "label": "bad",
+    "confidence": 1.0
+  },
+  {
+    "url": "https://www.google.com/",
+    "time": "2025-12-11T19:13:00.136767Z",
+    "label": "bad",
+    "confidence": 1.0
+  },
+  {
+    "url": "https://www.instagram.com/",
+    "time": "2025-12-11T19:12:25.253494Z",
+    "label": "good",
+    "confidence": 1.0
+  },
+  {
+    "url": "www.instagram.com",
+    "time": "2025-12-11T19:12:23.092590Z",
+    "label": "good",
+    "confidence": 1.0
+  },
+  {
+    "url": "http://paypal.com.cgi.bin.webscr.cmd.login.submit.dispatch.5885d80a13c03faee8dcbcd55a50598f04d34b4bf5tt1.mediareso.com/secure-code90/security/",
+    "time": "2025-12-11T19:11:51.218398Z",
+    "label": "bad",
+    "confidence": 1.0
+  },
+  {
+    "url": "https://www.google.com/",
+    "time": "2025-12-11T19:11:40.946082Z",
+    "label": "bad",
+    "confidence": 1.0
+  },
+  {
+    "url": "http://paypal.com.cgi.bin.webscr.cmd.login.submit.dispatch.5885d80a13c03faee8dcbcd55a50598f04d34b4bf5tt1.mediareso.com/secure-code90/security/",
+    "time": "2025-12-11T19:10:47.738233Z",
+    "label": "bad",
+    "confidence": 1.0
+  },
+  {
+    "url": "paypal.com.cgi.bin.webscr.cmd.login.submit.dispatch.5885d80a13c03faee8dcbcd55a50598f04d34b4bf5tt1.mediareso.com/secure-code90/security/",
+    "time": "2025-12-11T19:10:43.964031Z",
+    "label": "bad",
+    "confidence": 1.0
+  },
+  {
+    "url": "https://www.google.com/",
+    "time": "2025-12-11T19:09:53.580487Z",
+    "label": "bad",
+    "confidence": 1.0
+  },
+  {
+    "url": "https://www.google.com/",
+    "time": "2025-12-11T19:09:29.924994Z",
+    "label": "bad",
+    "confidence": 1.0
+  }
+]

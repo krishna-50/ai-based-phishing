@@ -1,0 +1,15 @@
+2025-12-12 00:39:27,319 INFO: Loaded model.pkl
+2025-12-12 00:39:27,327 INFO: Loaded tfidf_vectorizer.pkl
+2025-12-12 00:39:27,327 INFO: Loaded label_encoder.pkl
+2025-12-12 00:39:51,217 INFO: Loaded model.pkl
+2025-12-12 00:39:51,225 INFO: Loaded tfidf_vectorizer.pkl
+2025-12-12 00:39:51,226 INFO: Loaded label_encoder.pkl
+2025-12-12 00:43:16,222 INFO: Loaded model.pkl
+2025-12-12 00:43:16,230 INFO: Loaded tfidf_vectorizer.pkl
+2025-12-12 00:43:16,230 INFO: Loaded label_encoder.pkl
+2025-12-12 00:43:30,106 INFO: Loaded model.pkl
+2025-12-12 00:43:30,113 INFO: Loaded tfidf_vectorizer.pkl
+2025-12-12 00:43:30,114 INFO: Loaded label_encoder.pkl
+2025-12-12 00:48:38,039 INFO: Loaded model.pkl
+2025-12-12 00:48:38,046 INFO: Loaded tfidf_vectorizer.pkl
+2025-12-12 00:48:38,047 INFO: Loaded label_encoder.pkl

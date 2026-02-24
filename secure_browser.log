@@ -1,0 +1,15 @@
+2025-12-12 00:30:45,067 INFO: Loaded model from model.pkl
+2025-12-12 00:30:45,072 INFO: Loaded tfidf vectorizer from tfidf_vectorizer.pkl
+2025-12-12 00:30:45,072 INFO: Loaded label encoder from label_encoder.pkl
+2025-12-12 00:31:12,503 INFO: CLASSIFY | url=www.coincoele.com.br/scripts/smiles | label=bad | confidence=1.000 
+2025-12-12 00:31:21,084 INFO: PROCEED | url=www.coincoele.com.br/scripts/smiles | label=bad | confidence=1.000 | notes=User proceeded despite warning
+2025-12-12 00:31:39,563 INFO: Loaded model from model.pkl
+2025-12-12 00:31:39,571 INFO: Loaded tfidf vectorizer from tfidf_vectorizer.pkl
+2025-12-12 00:31:39,572 INFO: Loaded label encoder from label_encoder.pkl
+2025-12-12 00:32:07,991 INFO: CLASSIFY | url=www.fao.org/docrep/field/006/ad742e/ad742e00.htm | label=good | confidence=1.000 
+2025-12-12 00:32:38,522 INFO: CLASSIFY | url=paypal.com.cgi.bin.webscr.cmd.login.submit.dispatch.5885d80a13c03faee8dcbcd55a50598f04d34b4bf5tt1.mediareso.com/secure-code90/security | label=bad | confidence=1.000 
+2025-12-12 00:32:44,281 INFO: Recorded report for paypal.com.cgi.bin.webscr.cmd.login.submit.dispatch.5885d80a13c03faee8dcbcd55a50598f04d34b4bf5tt1.mediareso.com/secure-code90/security
+2025-12-12 00:32:44,285 INFO: REPORT | url=paypal.com.cgi.bin.webscr.cmd.login.submit.dispatch.5885d80a13c03faee8dcbcd55a50598f04d34b4bf5tt1.mediareso.com/secure-code90/security | label=bad | confidence=1.000 | notes=Hosts editing disabled in config.
+2025-12-12 00:33:33,682 INFO: Loaded model from model.pkl
+2025-12-12 00:33:33,689 INFO: Loaded tfidf vectorizer from tfidf_vectorizer.pkl
+2025-12-12 00:33:33,690 INFO: Loaded label encoder from label_encoder.pkl

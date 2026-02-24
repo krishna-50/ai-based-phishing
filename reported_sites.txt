@@ -1,0 +1,1 @@
+2025-12-11T19:02:44.281186Z | paypal.com.cgi.bin.webscr.cmd.login.submit.dispatch.5885d80a13c03faee8dcbcd55a50598f04d34b4bf5tt1.mediareso.com/secure-code90/security | bad | 1.000 | User reported site via UI
